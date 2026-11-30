@@ -5,6 +5,7 @@ on:
       environment:
         description: "Choose Environment"
         required: true
+        default: "staging"
         type: choice
         options:
           - staging
