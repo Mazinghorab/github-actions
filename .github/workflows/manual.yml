@@ -1,7 +1,16 @@
 name: Manual Github Action
 on:
-  workflow_dispatch: # Make the workflow runs within GUI
-
+  workflow_dispatch: # Make the workflow runs within "Github GUI"
+    inputs:
+      environment:
+        description: "Choose Environment"
+        required: true
+        default: "staging"
+        type: choice
+        options:
+          - staging
+          - production
+  
 jobs:
   delpoy:
     runs-on: ubuntu-latest
