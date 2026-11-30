@@ -1,0 +1,10 @@
+name: Manual Github Action
+on:
+  workflow_dispatch: # Make the workflow runs within GUI
+
+jobs:
+  delpoy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy Application
+        run: echo "Deploying the Application..."
