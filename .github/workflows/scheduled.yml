@@ -1,0 +1,11 @@
+name: Scheduled Workflow Practice
+on:
+  schedule:
+    - cron: "0 0 7 2 *"
+
+jobs:
+  daily-task:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Message
+        run: echo "Happy Birthday to me xd"
